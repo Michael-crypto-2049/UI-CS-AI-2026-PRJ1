@@ -24,5 +24,5 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 First, clone the repository or download the project files:
 ```bash
-git clone https://github.com/mahdizargarzadeh/UI-CS-AI-2026-PRJ1
+git clone https://github.com/Arshia2049/UI-CS-AI-2026-PRJ1
 cd UI-CS-AI-2026-PRJ1
